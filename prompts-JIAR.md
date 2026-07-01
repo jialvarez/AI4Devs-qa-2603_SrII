@@ -24,7 +24,6 @@ Quiero que crees pruebas E2E con Cypress para la interfaz de detalle de una posi
      * La tarjeta se mueve visualmente a la nueva columna.
      * Se dispara una petición `PUT` a `/candidates/:id` con el `currentInterviewStep` correcto (interceptada con `cy.intercept` y verificada con `cy.wait`).
 3. No modifiques la lógica de negocio del frontend/backend salvo que sea estrictamente necesario para hacer el componente testeable (por ejemplo, añadir `data-testid` a elementos clave si no existen selectores fiables). Si añades `data-testid`, dime cuáles y por qué.
-4. Documenta en un archivo `prompts-iniciales.md` en la raíz del repo los prompts que usaste para generar estas pruebas (este archivo es un entregable obligatorio del ejercicio).
-5. Al final, dime cómo ejecutar las pruebas (`npx cypress open` o `npx cypress run`) y qué debo tener corriendo (backend y frontend) antes de lanzarlas.
+4. Al final, dime cómo ejecutar las pruebas (`npx cypress open` o `npx cypress run`) y qué debo tener corriendo (backend y frontend) antes de lanzarlas.
 
 No hace falta que crees el Pull Request tú; yo me encargo de eso una vez revise los cambios.
